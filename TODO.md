@@ -1,0 +1,5 @@
+- [x] Create virtual environment
+- [x] Activate virtual environment
+- [x] Install dependencies from requirements.txt
+- [x] Run database migrations
+- [x] Start Django development server
